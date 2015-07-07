@@ -5,7 +5,7 @@
 1) Clone full OF repo into local filesystem, for e.g. into `~/Development`. This might take a while.
    
     mkdir -p ~/Development
-    git clone git@github.com:openframeworks/openFrameworks.git ~/Development
+    git clone git@github.com:openframeworks/openFrameworks.git ~/Development/openFrameworks
 
 
 2) Checkout openFrameworks stable branch.
