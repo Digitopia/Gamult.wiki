@@ -13,4 +13,4 @@
 3) Clone Gamult repo into `openFrameworks/apps/`.
   
     cd ~/Development/openFrameworks/apps
-    git clone git@github.com:Digitopia/Gamult.git
+    git clone https://github.com/Digitopia/Gamult.git
