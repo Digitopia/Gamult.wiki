@@ -10,7 +10,7 @@
     git checkout stable
 
 
-3) Clone Gamult repo into `openFrameworks/apps/`.
+3) Clone Gamult repo into `openFrameworks/apps`.
   
     cd ~/Development/openFrameworks/apps
     git clone https://github.com/Digitopia/Gamult.git
